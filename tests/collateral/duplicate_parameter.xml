@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<pd:pargen xmlns:pd="http://nhjschulz.github.io/1.0/pargen">
+    <pd:container name="CodeFlash" at="0x80000000">
+        <pd:blocks>
+            <pd:block name="first" offset="0x0" length="0x10">
+                <pd:data>
+                    <pd:param name="gain" offset="0x0" type="uint8">
+                        <pd:value>1</pd:value>
+                    </pd:param>
+                </pd:data>
+            </pd:block>
+            <pd:block name="second" offset="0x10" length="0x10">
+                <pd:data>
+                    <pd:param name="gain" offset="0x0" type="uint8">
+                        <pd:value>2</pd:value>
+                    </pd:param>
+                </pd:data>
+            </pd:block>
+        </pd:blocks>
+    </pd:container>
+</pd:pargen>

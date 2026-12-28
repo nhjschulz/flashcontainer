@@ -530,12 +530,15 @@ class Validator(Walker):
         self.blocklist: Dict[str, Block] = {}
         self.paramlist: Dict[Optional[str], Parameter] = {}
 
+    def pre_run(self) -> None:
+        # Parameter names become global C and linker symbols across all containers.
+        self.paramlist.clear()
+
     def begin_container(self, container: Container) -> None:
         self.blocklist = {}
 
     def begin_block(self, block: Block) -> None:
         self.last_param = None
-        self.paramlist = {}
 
         if block.name in self.blocklist:
             self.error(
