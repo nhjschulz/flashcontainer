@@ -194,7 +194,8 @@ section "Flashcontainer" {
                     The software shall detect these errors in the definition, report them as error and
                     generate no output in this case:
 
-                    - duplicate block or parameter names
+                    - duplicate block names within a container
+                    - duplicate parameter names anywhere in the definition, across all blocks and containers
                     - overlapping blocks
                     - overlapping parameters
                     - parameters overlapping a block header

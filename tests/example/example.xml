@@ -20,7 +20,7 @@
                             <pd:comment>Integer array example</pd:comment>
                             <pd:value>[-4, -3, -2, -1, 0, 1, 2, 3, 4]</pd:value>
                         </pd:param>
-                    <pd:crc offset="0xfc" name="crc" type="uint32">
+                    <pd:crc offset="0xfc" name="crcQm" type="uint32">
                         <pd:comment>block crc32 (IEEE802.3)</pd:comment>
                         <pd:memory from="0x0000" to="."/>
                         <pd:config  polynomial="0x04C11DB7" init="0xFFFFFFFF" rev_in="true" rev_out="true" final_xor="true"></pd:config>
@@ -47,7 +47,7 @@
                     <pd:param offset="." name="negativePi" type="float32">
                         <pd:value>-3.141</pd:value>
                     </pd:param>
-                    <pd:crc offset="0x1fc" name="crc" type="uint32">
+                    <pd:crc offset="0x1fc" name="crcSafety" type="uint32">
                          <pd:comment>block crc32 (IEEE802.3)</pd:comment>
                          <pd:memory from="0x0000" to="."/>
                     </pd:crc>

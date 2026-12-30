@@ -189,6 +189,28 @@ section "SW-Tests" {
             ]
         }
 
+        SwTestCase tc_duplicate_parameter_across_blocks {
+            description =
+                """
+                Check that a repeated parameter name in separate blocks produces a validation
+                error and no output files (`tests/test_model_validate.py`).
+                """
+            verifies = [
+                SwRequirements.sw_req_model_validation
+            ]
+        }
+
+        SwTestCase tc_duplicate_parameter_across_containers {
+            description =
+                """
+                Check that a repeated parameter name in different containers is rejected
+                (`tests/test_model_validate.py`).
+                """
+            verifies = [
+                SwRequirements.sw_req_model_validation
+            ]
+        }
+
         SwTestCase tc_overlapping_parameter {
             description =
                 """
